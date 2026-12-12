@@ -6,7 +6,7 @@ export const SITE = {
   name: 'Abdulbosit Alijonov',
   handle: 'ALIJONOV',
   role: 'Backend Developer',
-  roleLine: 'SOFTWARE ENGINEER · BACKEND',
+  roleLine: 'AI ENGINEER · BACKEND DEVELOPER',
   intro: 'I build and deploy reliable backend systems with Python and Go — REST APIs, business logic, and products shipped from scratch.',
   tagline: 'From requirements to production, reliably.',
   availability: 'Open to new opportunities',
@@ -52,10 +52,16 @@ export const SERVICES = [
     theme: 'violet',
   },
   {
+    word: 'LLM Integration',
+    line: 'Local LLMs with Ollama, custom Modelfiles, and RAG over your own data.',
+    tags: ['Ollama', 'RAG', 'Llama 3'],
+    theme: 'light',
+  },
+  {
     word: 'Deploy & Ops',
     line: 'Dockerized services, CI/CD pipelines, and production-ready servers.',
     tags: ['Docker', 'Nginx', 'Linux'],
-    theme: 'light',
+    theme: 'violet',
   },
 ] as const
 
@@ -79,6 +85,7 @@ export const STACK = [
   'GitHub Actions',
   'REST API',
   'Linux',
+  'Ollama',
 ] as const
 
 /** About statement — `mark` gets the hand-drawn underline. */
@@ -132,6 +139,7 @@ export const SKILLS = [
   { category: 'Backend & Frameworks', items: ['Python', 'Django', 'DRF', 'FastAPI', 'Go', 'PHP', 'Laravel', 'C#', '.NET'] },
   { category: 'Databases & Queues', items: ['PostgreSQL', 'MySQL', 'SQLite', 'Redis', 'Celery'] },
   { category: 'DevOps & Infrastructure', items: ['Linux', 'Nginx', 'Docker', 'Docker Compose', 'GitHub Actions', 'Git'] },
+  { category: 'AI & LLM', items: ['Ollama', 'Llama 3', 'Gemma', 'RAG', 'Embeddings', 'Modelfile'] },
   { category: 'Realtime & Web', items: ['WebSockets', 'JavaScript', 'HTML', 'CSS', 'TailwindCSS', 'Bootstrap'] },
 ] as const
 

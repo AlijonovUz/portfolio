@@ -15,7 +15,7 @@ export default function Home() {
   const { hash } = useLocation()
 
   useEffect(() => {
-      document.title = 'Abdulbosit Alijonov — Software Engineer'
+      document.title = 'Abdulbosit Alijonov — Backend Developer'
   }, [])
 
   // the hero is the only non-pinned light section without its own trigger
