@@ -783,11 +783,10 @@ body[data-intro='playing'] .chrome-right .chrome-btn {
 }
 .role-line {
   align-self: flex-end;
-  margin-top: 0.9em;
+  margin-top: calc(0.9em + 2.3vw);   /* oldin: 0.9em */
   font: 600 clamp(10px, 1.05vw, 14px) / 1 var(--mono);
   letter-spacing: 0.09em;
 }
-
 .hero-meta {
   position: absolute;
   left: var(--pad);
