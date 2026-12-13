@@ -95,7 +95,7 @@ export default function Contact() {
           {SITE.handle}
           <i className="dot" />
         </h2>
-        <p className="ct-role">AI ENGINEER & FULLSTACK DEVELOPER — WEB · APIS · AI</p>
+        <p className="ct-role">AI ENGINEER & BACKEND DEVELOPER — WEB · APIS · AI</p>
         <p className="ct-type" aria-label={SITE.tagline}>
           <span className="ct-text" aria-hidden />
           <i className="ct-caret" aria-hidden />
