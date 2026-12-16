@@ -353,6 +353,7 @@ body[data-intro='playing'] .chrome-right .chrome-btn {
   padding: 8px;
   max-height: 46vh;
   overflow: auto;
+  overscroll-behavior: contain;
 }
 .palette-list li {
   display: grid;

@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import { NAV, SITE } from '../data/site'
 import { WORKS } from '../data/works'
 import { isSoundOn, setSound } from '../lib/sound'
+import { lockScroll } from '../lib/scroll'
 import { useGo } from './Transition'
 
 type Item = { id: string; group: string; label: string; hint?: string; run: () => void }
@@ -75,10 +76,13 @@ export function CommandPalette({ open, onClose }: { open: boolean; onClose: () =
   }, [items, query])
 
   useEffect(() => {
-    if (open) {
-      setQuery('')
-      setActive(0)
-      requestAnimationFrame(() => input.current?.focus())
+    if (!open) return
+    setQuery('')
+    setActive(0)
+    lockScroll(true)
+    requestAnimationFrame(() => input.current?.focus())
+    return () => {
+      if (document.body.dataset.intro !== 'playing') lockScroll(false)
     }
   }, [open])
 
@@ -120,7 +124,7 @@ export function CommandPalette({ open, onClose }: { open: boolean; onClose: () =
           onChange={(e) => setQuery(e.target.value)}
           aria-label="Search commands"
         />
-        <ul className="palette-list">
+        <ul className="palette-list" data-lenis-prevent>
           {filtered.length === 0 && <li className="palette-empty">No results</li>}
           {filtered.map((item, i) => (
             <li
