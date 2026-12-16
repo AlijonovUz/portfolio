@@ -92,6 +92,8 @@ export function CommandPalette({ open, onClose }: { open: boolean; onClose: () =
 
   const choose = (item?: Item) => {
     if (!item) return
+    // unlock synchronously so same-page scrollToTarget inside item.run() isn't ignored by stopped Lenis
+    if (document.body.dataset.intro !== 'playing') lockScroll(false)
     onClose()
     item.run()
   }
