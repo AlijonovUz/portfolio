@@ -109,7 +109,7 @@ export const EXPERIENCE = [
   {
     role: 'Backend Mentor',
     company: "Najot Ta'lim",
-    period: 'Nov 2025 – Aug 2026',
+    period: 'Nov 2025 – Sep 2026',
     points: [
       'Provided practical guidance and mentorship to students in Python backend development',
       'Reviewed assignments and analyzed code to strengthen coding standards and architecture habits',
